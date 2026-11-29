@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f1">
+  <meta name="description" content="استوديو عربي لصياغة عناوين وأوصاف المنتجات الإعلانية وتقييم مؤشرات الجاذبية البصرية.">
+  <title>سوق — استوديو النصوص التجارية</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="سوق، الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none"><rect x="2" y="2" width="36" height="36" rx="12" fill="currentColor"/><path d="M11 26.5V14h4.2v2.3c.8-1.7 2.3-2.6 4.4-2.6 3.3 0 5.3 2.2 5.3 5.7v7.1h-4.3v-6.4c0-1.7-.8-2.7-2.3-2.7-1.7 0-2.8 1.2-2.8 3.1v6H11Z" fill="#F7F8F3"/><path d="M27.5 12v5.2h5.2" stroke="#C9F36B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-word">سوق<span class="brand-dot">.</span><small>استوديو التجارة</small></span>
+    </a>
+    <nav class="topnav" aria-label="التنقل الرئيسي">
+      <a class="nav-active" href="#workspace">استوديو الكتابة</a>
+      <a href="#media">تحليل الإعلان</a>
+    </nav>
+    <div class="topbar-meta"><span class="status-dot"></span><span>مساحة عمل خاصة</span></div>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-rule"></span>مختبر الرسائل التجارية <span class="eyebrow-count">01 / 02</span></div>
+        <h1 id="hero-title">كلماتٌ أوضح.<br><span>اختيارٌ أسهل.</span></h1>
+        <p>حوّل تفاصيل منتجك إلى رسائل بيع تستحق الاختبار — بعناوين لافتة، أوصاف جاهزة، وعبارات استعجال مسؤولة.</p>
+      </div>
+      <aside class="hero-note" aria-label="منهجية التقييم">
+        <span class="note-index">مبدأ الاستوديو</span>
+        <span class="note-mark" aria-hidden="true">“</span>
+        <p>الإقناع يبدأ من فائدة حقيقية، لا من وعدٍ لا يمكن إثباته.</p>
+        <span class="note-signature">— كتابة مسؤولة، أداء قابل للاختبار</span>
+      </aside>
+      <div class="hero-stamp" aria-hidden="true"><span>كلمات</span><b>×</b><span>تجارة</span></div>
+    </section>
+
+    <section id="workspace" class="workspace" aria-label="إعداد الإعلان">
+      <div class="section-heading">
+        <div><span class="section-kicker">ابدأ من المنتج</span><h2>أخبرنا بما تبيعه</h2></div>
+        <span class="step-label"><b>١</b> البيانات <i></i><b class="step-muted">٢</b> الصياغة</span>
+      </div>
+      <div class="workspace-grid">
+        <form id="copy-form" class="form-panel">
+          <div class="panel-topline"><span class="panel-number">01</span><span>معلومات المنتج</span><span class="required-note">* حقول مطلوبة</span></div>
+          <label class="field-label" for="product-type">ما نوع المنتج؟ <span>*</span></label>
+          <input id="product-type" name="productType" type="text" maxlength="90" placeholder="مثال: حقيبة سفر خفيفة" autocomplete="off" required>
+          <div class="field-hint"><span>اكتب الاسم الذي تريد ظهوره في العنوان.</span><span id="type-count">0 / 90</span></div>
+
+          <label class="field-label description-label" for="product-description">صف المنتج ومزاياه <span>*</span></label>
+          <textarea id="product-description" name="description" rows="5" maxlength="700" placeholder="ما الذي يقدمه؟ لمن يناسب؟ أضف المزايا المؤكدة والتفاصيل التي تهمّ المشتري…" required></textarea>
+          <div class="field-hint"><span>استخدم معلومات دقيقة؛ سنبني الاقتراحات عليها.</span><span id="description-count">0 / 700</span></div>
+
+          <div class="field-row">
+            <div class="select-wrap">
+              <label class="field-label" for="tone">نبرة الكتابة</label>
+              <select id="tone" name="tone">
+                <option value="واثقة وواضحة">واثقة وواضحة</option>
+                <option value="ودودة وقريبة">ودودة وقريبة</option>
+                <option value="راقية ومختصرة">راقية ومختصرة</option>
+                <option value="عملية ومباشرة">عملية ومباشرة</option>
+                <option value="حيوية ومشجّعة">حيوية ومشجّعة</option>
+              </select>
+            </div>
+            <div class="select-wrap">
+              <label class="field-label" for="audience">الجمهور (اختياري)</label>
+              <input id="audience" name="audience" type="text" maxlength="70" placeholder="مثال: محبو السفر">
+            </div>
+          </div>
+
+          <label class="truth-check"><input id="truth-check" type="checkbox"><span class="checkmark" aria-hidden="true"></span><span>أؤكد مراجعة أي ادعاء عن السعر أو المخزون أو النتائج قبل نشره.</span></label>
+          <div id="form-error" class="form-error" role="alert" hidden></div>
+          <button id="generate-button" class="primary-button" type="submit">
+            <span class="button-icon" aria-hidden="true">✳</span><span>أنشئ ٦٠ صياغة</span><span class="button-arrow" aria-hidden="true">←</span>
+          </button>
+          <p class="privacy-line"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 7V5a4 4 0 0 1 8 0v2m-9 0h10v7H3V7Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="10.3" r=".8" fill="currentColor"/></svg>لا تُحفظ مدخلاتك أو تُرسل إلى خادم خارجي.</p>
+        </form>
+
+        <aside class="guide-panel">
+          <div class="guide-head"><span class="guide-spark">✳</span><div><span class="section-kicker">كيف يعمل؟</span><h3>من المعلومة إلى الرسالة</h3></div></div>
+          <ol class="guide-steps">
+            <li><span class="guide-num">١</span><div><b>أضف الحقيقة</b><p>اكتب تفاصيل المنتج كما هي، وحدّد ما يميّزه فعلًا.</p></div></li>
+            <li><span class="guide-num">٢</span><div><b>استكشف الزوايا</b><p>قارن ٢٠ عنوانًا و٢٠ وصفًا وعبارات استعجال قصيرة.</p></div></li>
+            <li><span class="guide-num">٣</span><div><b>اختبر واختَر</b><p>الدرجة مؤشر لغوي إرشادي؛ الأداء الحقيقي يُقاس باختبار جمهورك.</p></div></li>
+          </ol>
+          <div class="score-legend"><span class="legend-title">مقياس الإقناع التقريبي</span><div><i class="legend-dot green"></i><span>قوي</span><b>٧٥+</b></div><div><i class="legend-dot amber"></i><span>يستحق التحسين</span><b>٥٥–٧٤</b></div><div><i class="legend-dot red"></i><span>يحتاج مراجعة</span><b>أقل من ٥٥</b></div></div>
+          <p class="guide-footnote">هذا مقياس لصياغة النص فقط؛ ليس نسبة تحويل أو توقعًا للمبيعات.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="results" class="results-section" aria-labelledby="results-title" hidden>
+      <div class="results-head">
+        <div><span class="section-kicker">مختبر الصياغة</span><h2 id="results-title">اختر زاوية تستحق الاختبار</h2><p class="results-summary">تم إعداد الصياغات اعتمادًا على تفاصيل المنتج التي أدخلتها.</p></div>
+        <button id="copy-all" class="secondary-button" type="button"><span aria-hidden="true">▤</span> نسخ القائمة</button>
+      </div>
+      <div class="results-toolbar">
+        <div id="result-tabs" class="result-tabs" role="tablist" aria-label="أنواع النتائج">
+          <button class="result-tab active" type="button" role="tab" aria-selected="true" data-tab="titles">العناوين <span>٢٠</span></button>
+          <button class="result-tab" type="button" role="tab" aria-selected="false" data-tab="urgency">عبارات الندرة <span>٢٠</span></button>
+          <button class="result-tab" type="button" role="tab" aria-selected="false" data-tab="descriptions">الأوصاف <span>٢٠</span></button>
+        </div>
+        <span class="score-caption"><i class="legend-dot green"></i>درجة إقناع تقديرية من ١٠٠</span>
+      </div>
+      <p id="scarcity-warning" class="scarcity-warning" hidden><span aria-hidden="true">!</span> استخدم عبارات الندرة فقط عندما تعكس مخزونًا أو عرضًا حقيقيًا قائمًا.</p>
+      <div id="result-list" class="result-list" role="tabpanel" aria-live="polite"></div>
+      <div class="results-disclaimer"><span>ⓘ</span><p>الدرجات تقديرية وتستند إلى مؤشرات لغوية مثل وضوح المنفعة، ذكر المنتج، وقوة الدعوة إلى الإجراء. لا تستخدم ادعاءً أو ندرةً أو وعدًا إلا إذا كان صحيحًا ويمكن إثباته.</p></div>
+    </section>
+
+    <section id="media" class="media-section" aria-labelledby="media-title">
+      <div class="media-heading"><div><span class="section-kicker">مختبر الصورة والفيديو</span><h2 id="media-title">هل يلفت إعلانك النظر؟</h2><p>ارفع صورة أو فيديو لتحليل مؤشرات بصرية أولية — دون رفع الملف من جهازك.</p></div><span class="media-step">02 <i> / </i>02</span></div>
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="اختيار صورة أو فيديو للإعلان">
+        <input id="media-file" type="file" accept="image/*,video/*" hidden>
+        <div class="upload-illustration" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="3" y="3" width="42" height="42" rx="14" fill="#E8EDDF"/><path d="M24 31V16m0 0-6 6m6-6 6 6M14 30v5h20v-5" stroke="#315A36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="14" r="3" fill="#C8EF62"/></svg></div>
+        <div class="drop-copy"><b>اسحب ملف الإعلان إلى هنا</b><span>أو <u>اختر من جهازك</u> · صورة أو فيديو · حتى ١٠٠ ميغابايت</span></div>
+        <span class="file-types">JPG · PNG · WEBP · MP4 · MOV</span>
+      </div>
+      <div id="media-error" class="media-error" role="alert" hidden></div>
+      <div id="media-result" class="media-result" hidden aria-live="polite"></div>
+      <p class="media-privacy"><span aria-hidden="true">⌑</span> تحليل محلي داخل المتصفح. لا نخزّن الملف ولا نرسله. المؤشر يقيس خصائص بصرية وتقنية فقط، وليس نجاح الإعلان أو مبيعاته.</p>
+    </section>
+
+    <footer class="site-footer"><a class="footer-brand" href="#top">سوق<span>.</span></a><span>كتابة مسؤولة. قرارات أذكى.</span><a href="#workspace">العودة إلى الاستوديو ↑</a></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
